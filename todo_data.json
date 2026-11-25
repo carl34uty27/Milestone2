@@ -1,0 +1,18 @@
+{
+    "lists": [
+        "Tasks"
+    ],
+    "tasks": [
+        {
+            "title": "collage",
+            "list": "Tasks",
+            "done": false,
+            "important": true,
+            "my_day": true,
+            "due": "2026-12-31",
+            "priority": "High",
+            "notes": "do it",
+            "created": "2026-11-26"
+        }
+    ]
+}
