@@ -27,7 +27,7 @@ def fix_task(task):
         task.setdefault(key, val)
 
 
-def load_data(path=DATA_FILE):
+def load_data(path=DATA_FILE):carl34uty27/rtfg
     data = {"lists": ["Tasks"], "tasks": []}
     if os.path.exists(path):
         try:
